@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clara · Finanzas personales</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#202e28;font:15px system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #61a98a;outline-offset:2px}.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh}aside{background:#173d32;color:#e4f1e8;padding:30px 20px;display:flex;flex-direction:column;gap:32px}.brand{font-size:30px;font-weight:750;letter-spacing:-1.6px;display:flex;align-items:center;gap:12px}.logo{width:38px;height:38px;background:#c7e9a1;color:#173d32;border-radius:13px;display:grid;place-items:center;font-size:25px}.nav{display:grid;gap:7px}.nav button{background:transparent;color:#c5d8ce;border:0;text-align:left;padding:13px 15px;border-radius:12px}.nav button.active{background:#31594a;color:white;font-weight:650}.nav b{display:inline-block;width:28px;font-size:19px}.asidefoot{margin-top:auto;color:#b1cabe;font-size:12px;line-height:1.6}main{padding:38px clamp(20px,4vw,70px);max-width:1500px;width:100%;margin:auto;align-self:start}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;font-weight:750;color:#527161}h1{font-size:clamp(29px,3.5vw,46px);letter-spacing:-2px;margin:5px 0;font-weight:720}h2{font-size:21px;letter-spacing:-.6px;margin:0 0 5px}p{margin:0;color:#627269;line-height:1.5}.primary{background:#205b43;color:white;border:0;padding:13px 19px;border-radius:12px;font-weight:650}.secondary,select,input{border:1px solid #d5ddd3;background:white;color:#26382d;border-radius:10px;padding:10px 12px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.cards{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-bottom:20px}.card,.panel{background:#fff;border:1px solid #e0e5dc;border-radius:20px;padding:22px}.hero{background:#d4edaf;border-color:#c4df9b;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:135px;height:135px;border:22px solid #c0df94;border-radius:50%;right:-65px;bottom:-75px;pointer-events:none}.label{font-size:13px;font-weight:650;color:#52675a}.amount{font-size:clamp(23px,2.7vw,39px);font-weight:730;letter-spacing:-1.6px;margin:9px 0 4px;overflow-wrap:anywhere}.small{font-size:12px;color:#607166}.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;margin-bottom:20px}.panel{min-width:0}.chart{display:flex;align-items:center;gap:22px;margin-top:22px;flex-wrap:wrap}.donut{width:150px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;flex-shrink:0}.hole{width:105px;aspect-ratio:1;background:white;border-radius:50%;display:grid;place-content:center;text-align:center}.legend{flex:1;min-width:130px;display:grid;gap:10px}.leg{display:flex;align-items:center;gap:8px;font-size:13px}.dot{width:10px;height:10px;border-radius:50%;flex:none}.leg strong{margin-left:auto}.goal{margin-top:19px}.goalhead{display:flex;justify-content:space-between;gap:8px;align-items:center}.track{height:9px;border-radius:20px;background:#e8ede5;margin:9px 0;overflow:hidden}.fill{height:100%;background:#65a575;border-radius:20px}.rows{margin-top:14px}.row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #edf0ea}.row:last-child{border:0}.icon{width:40px;height:40px;border-radius:13px;background:#edf3e8;display:grid;place-items:center;font-size:19px;flex:none}.desc{flex:1;min-width:0}.desc strong{display:block;overflow-wrap:anywhere}.value{font-weight:700;white-space:nowrap}.positive{color:#237049}.negative{color:#a34838}.plain{border:0;background:transparent;color:#356349;padding:6px;font-weight:600}.empty{padding:24px 0;color:#69796d}.hidden{display:none!important}.filters{display:flex;gap:9px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#13261c66;display:grid;place-items:center;padding:16px;z-index:5}.dialog{width:min(440px,100%);background:white;border-radius:22px;padding:24px;box-shadow:0 15px 70px #11271933}.field{display:grid;gap:6px;margin:14px 0;font-size:13px;font-weight:650}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}.notice{font-size:12px;color:#617369;margin-top:15px}.budgetrow{padding:15px 0;border-bottom:1px solid #e4e9e0}.budgetrow:last-child{border:0} .danger{color:#a34838} .sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.tag{background:#e8f1df;border-radius:20px;padding:4px 9px;font-size:11px;color:#385b3d}.footnote{margin-top:18px;font-size:12px;color:#718075}
+@media(max-width:900px){.shell{grid-template-columns:175px 1fr}aside{padding:24px 13px}.grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{grid-column:span 2}}@media(max-width:600px){.shell{display:block}aside{padding:14px;gap:12px}.brand{font-size:23px}.logo{width:30px;height:30px}.nav{display:flex;overflow:auto;gap:3px}.nav button{padding:9px;white-space:nowrap;font-size:12px}.nav b{display:none}.asidefoot{display:none}main{padding:22px 14px}.card,.panel{padding:16px}.amount{font-size:26px}.cards{gap:9px}.chart{justify-content:center}.legend{min-width:100%}}
+</style><meta name="theme-color" content="#173d32"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"></head><body>
+<style>
+#vaultGate{position:fixed;inset:0;z-index:100;background:#173d32;display:grid;place-items:center;padding:20px}
+#vaultGate[hidden]{display:none}
+#vaultGate form{width:min(390px,100%);background:#fff;border-radius:22px;padding:26px}
+#vaultGate input{width:100%}#vaultError{color:#a34838;min-height:22px;font-size:13px;margin:10px 0}
+</style>
+<div id="vaultGate"><form id="vaultForm"><div class="eyebrow">Clara · Privacidad</div><h2 id="vaultTitle">Protege tus finanzas</h2><p id="vaultHelp"></p>
+<label class="field">PIN de 6 a 12 dígitos<input id="vaultPin" type="password" inputmode="numeric" pattern="[0-9]{6,12}" minlength="6" maxlength="12" required autocomplete="off"></label>
+<label class="field" id="confirmField">Repite el PIN<input id="vaultConfirm" type="password" inputmode="numeric" maxlength="12" autocomplete="off"></label>
+<div id="vaultError" role="alert"></div><button class="primary" id="vaultSubmit" type="submit">Continuar</button></form></div>
+<script>
+const vault=(()=>{
+const storage='clara-finance-v1';let key,salt,queue=Promise.resolve();
+const enc=new TextEncoder(),dec=new TextDecoder();
+const b64=b=>{let a=new Uint8Array(b),s="";for(let i=0;i<a.length;i+=8192)s+=String.fromCharCode(...a.subarray(i,i+8192));return btoa(s)};
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function derive(pin,s){let material=await crypto.subtle.importKey('raw',enc.encode(pin),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt:s,iterations:600000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function write(snapshot){let iv=crypto.getRandomValues(new Uint8Array(12));let cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(snapshot));localStorage.setItem(storage,JSON.stringify({version:2,salt:b64(salt),iv:b64(iv),cipher:b64(cipher)}))}
+function save(obj){let snapshot=JSON.stringify(obj);queue=queue.catch(()=>{}).then(()=>write(snapshot));queue.catch(()=>alert('No se pudieron guardar los datos cifrados. Comprueba el almacenamiento del navegador.'));return queue}
+async function open(){
+if(!window.crypto?.subtle){document.getElementById('vaultHelp').textContent='Abre Clara mediante HTTPS para activar el cifrado.';document.getElementById('vaultSubmit').disabled=true;return new Promise(()=>{})}
+let raw=localStorage.getItem(storage),stored=raw?JSON.parse(raw):null,locked=stored?.version===2;
+let $=id=>document.getElementById(id);
+$('vaultTitle').textContent=locked?'Desbloquear Clara':'Crea tu PIN';
+$('vaultHelp').textContent=locked?'Introduce tu PIN para abrir tus finanzas.':'Elige un PIN de 6 a 12 dígitos. Guárdalo en un lugar seguro. No se puede recuperar desde Clara.';
+$('confirmField').hidden=locked;$('confirmField').style.display=locked?'none':'grid';
+return new Promise(resolve=>{$('vaultForm').onsubmit=async e=>{e.preventDefault();let pin=$('vaultPin').value;
+if(!/^[0-9]{6,12}$/.test(pin))return;
+if(!locked&&pin!==$('vaultConfirm').value){$('vaultError').textContent='Los PIN no coinciden.';return}
+$('vaultSubmit').disabled=true;$('vaultError').textContent='';
+try{salt=locked?bytes(stored.salt):crypto.getRandomValues(new Uint8Array(16));key=await derive(pin,salt);
+let obj=locked?JSON.parse(dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(stored.iv)},key,bytes(stored.cipher)))):stored;
+if(!locked&&obj)await write(JSON.stringify(obj));
+$('vaultPin').value='';$('vaultConfirm').value='';$('vaultGate').hidden=true;resolve(obj);
+}catch(err){$('vaultError').textContent=locked?'PIN incorrecto o datos dañados.':'No se pudo guardar el cifrado.'}
+finally{$('vaultSubmit').disabled=false}
+}})}
+async function lock(){await queue;location.reload()}
+return {open,save,lock};
+})();
+</script>
+<div class="shell"><aside><div class="brand"><span class="logo">◈</span> Clara</div><nav class="nav" id="nav"></nav><div class="asidefoot">Finanzas personales<br>Datos guardados en este navegador</div></aside>
+<main><header><div><div class="eyebrow">Tu espacio financiero</div><h1 id="title">Resumen</h1><p id="subtitle">Una vista clara de tus finanzas.</p></div><button class="primary" id="add">＋ Movimiento</button></header>
+<div class="toolbar"><div class="filters"><label><span class="small">Mes </span><input type="month" id="month"></label></div><div class="filters"><select id="currency" aria-label="Moneda"><option>EUR</option><option>USD</option><option>MXN</option><option>ARS</option><option>COP</option><option>CLP</option><option>PEN</option></select><button class="secondary" id="export">Exportar CSV</button></div></div>
+<section id="dashboard"><div class="cards"><div class="card hero"><div class="label">Balance del mes</div><div class="amount" id="balance"></div><div class="small">Ingresos menos gastos</div></div><div class="card"><div class="label">Ingresos</div><div class="amount positive" id="income"></div><div class="small">Entradas del mes</div></div><div class="card"><div class="label">Gastos</div><div class="amount negative" id="expense"></div><div class="small">Salidas del mes</div></div></div>
+<div class="grid"><div class="panel"><h2>Distribución de gastos</h2><p>Por categoría en el mes</p><div class="chart" id="chart"></div></div><div class="panel"><div class="sectiontitle"><h2>Metas de ahorro</h2><button class="plain" id="quickGoal">＋ Meta</button></div><div id="dashGoals"></div></div></div>
+<div class="panel"><div class="sectiontitle"><h2>Movimientos recientes</h2><button class="plain" id="all">Ver todos →</button></div><div class="rows" id="recent"></div></div></section>
+<section id="transactions" class="hidden"><div class="panel"><div class="filters"><input id="search" placeholder="Buscar movimiento"><select id="filter"><option value="all">Todos</option><option value="income">Ingresos</option><option value="expense">Gastos</option></select></div><div class="rows" id="list"></div></div></section>
+<section id="goals" class="hidden"><div class="panel"><div class="sectiontitle"><h2>Objetivos de ahorro</h2><button class="primary" id="newGoal">＋ Nueva meta</button></div><div id="goalList"></div></div></section>
+<section id="budgets" class="hidden"><div class="panel"><div class="sectiontitle"><h2>Presupuestos mensuales</h2><button class="primary" id="newBudget">＋ Presupuesto</button></div><div id="budgetList"></div></div></section>
+<div class="footnote" id="foot"></div></main></div>
+<div class="modal hidden" id="modal"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><h2 id="modalTitle"></h2><form id="form"><div id="fields"></div><div class="actions"><button type="button" class="secondary" id="cancel">Cancelar</button><button class="primary" type="submit">Guardar</button></div></form></div></div>
+<script>
+(async()=>{
+const initial=await vault.open();
+const $=id=>document.getElementById(id);
+const cats=['Alimentación','Transporte','Vivienda','Salud','Ocio','Compras','Otros'];
+const colors=['#5f9e77','#d69a58','#7797b3','#ae87a4','#d4b95d','#83aaa0','#9b9f96'];
+const icons=['◉','↗','⌂','✚','♫','◇','•'];
+const today=()=>{let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+let data=initial;
+let demo=false;
+if(!data){demo=true;let m=today().slice(0,7);data={currency:'EUR',demo:true,transactions:[['income','Sueldo',2450,'Otros', '02'],['expense','Alquiler',850,'Vivienda','03'],['expense','Supermercado',185,'Alimentación','05'],['expense','Transporte',45,'Transporte','06'],['expense','Cena',38,'Ocio','07'],['expense','Farmacia',27,'Salud','08'],['expense','Compra semanal',92,'Alimentación','10']].map(([type,name,amount,cat,day])=>({id:uid(),type,name,amount,cat,date:m+'-'+day})),goals:[{id:uid(),name:'Fondo de emergencia',target:3000,saved:1150},{id:uid(),name:'Vacaciones',target:1200,saved:420}],budgets:{'Alimentación':400,'Transporte':120,'Ocio':150}}}
+const save=()=>vault.save(data);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>new Intl.NumberFormat('es-ES',{style:'currency',currency:data.currency,maximumFractionDigits:2}).format(n);
+const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+let view='dashboard', mode='', editId='';
+const pages={dashboard:['▦','Resumen','Una vista clara de tus finanzas.'],transactions:['⇄','Movimientos','Consulta y organiza tus ingresos y gastos.'],goals:['◎','Ahorros','Sigue el progreso de tus objetivos.'],budgets:['▤','Presupuestos','Define límites para tus gastos.']};
+$('month').value=today().slice(0,7);$('currency').value=data.currency;
+function monthly(){return data.transactions.filter(t=>t.date.startsWith($('month').value)).sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id))}
+function navigate(v){view=v;for(let k in pages)$(k).classList.toggle('hidden',k!==v);$('title').textContent=pages[v][1];$('subtitle').textContent=pages[v][2];render()}
+function row(t){return '<div class="row"><div class="icon">'+(t.type==='income'?'↙':icons[cats.indexOf(t.cat)]||'•')+'</div><div class="desc"><strong>'+esc(t.name)+'</strong><span class="small">'+esc(t.cat)+' · '+fmtDate(t.date)+'</span></div><span class="value '+(t.type==='income'?'positive':'negative')+'">'+(t.type==='income'?'+':'−')+money(t.amount)+'</span><button class="plain" aria-label="Editar movimiento" onclick="openModal(\'transaction\',\''+t.id+'\')">✎</button></div>'}
+function goal(g,full=false){let pct=Math.min(100,Math.round(g.saved/g.target*100));return '<div class="goal"><div class="goalhead"><strong>'+esc(g.name)+'</strong><span class="tag">'+pct+'%</span></div><div class="track"><div class="fill" style="width:'+pct+'%"></div></div><div class="small">'+money(g.saved)+' de '+money(g.target)+'</div>'+(full?'<div class="actions"><button class="plain" onclick="openModal(\'contribution\',\''+g.id+'\')">＋ Aportar</button><button class="plain" onclick="openModal(\'goal\',\''+g.id+'\')">Editar</button></div>':'')+'</div>'}
+function render(){
+$('nav').innerHTML=Object.entries(pages).map(([k,p])=>'<button class="'+(k===view?'active':'')+'" onclick="navigate(\''+k+'\')"><b>'+p[0]+'</b>'+p[1]+'</button>').join('');
+let ts=monthly(), inc=ts.filter(t=>t.type==='income').reduce((s,t)=>s+t.amount,0), exp=ts.filter(t=>t.type==='expense').reduce((s,t)=>s+t.amount,0);
+$('balance').textContent=money(inc-exp);$('income').textContent=money(inc);$('expense').textContent=money(exp);
+let sums=cats.map(c=>ts.filter(t=>t.type==='expense'&&t.cat===c).reduce((s,t)=>s+t.amount,0));let pos=0;let stops=sums.map((n,i)=>{let a=pos;pos+=exp?n/exp*100:0;return colors[i]+' '+a+'% '+pos+'%'}).join(',');
+$('chart').innerHTML='<div class="donut" style="background:'+(exp?'conic-gradient('+stops+')':'#e8ede5')+'"><div class="hole"><strong>'+cats.filter((c,i)=>sums[i]>0).length+'</strong><span class="small">categorías</span></div></div><div class="legend">'+cats.map((c,i)=>sums[i]?'<div class="leg"><i class="dot" style="background:'+colors[i]+'"></i>'+c+'<strong>'+Math.round(sums[i]/exp*100)+'%</strong></div>':'').join('')+(exp?'':'<span class="empty">Sin gastos este mes.</span>')+'</div>';
+$('dashGoals').innerHTML=data.goals.map(g=>goal(g)).join('')||'<div class="empty">Crea tu primera meta.</div>';
+$('goalList').innerHTML=data.goals.map(g=>goal(g,true)).join('')||'<div class="empty">No hay metas todavía.</div>';
+$('recent').innerHTML=ts.slice(0,5).map(row).join('')||'<div class="empty">No hay movimientos este mes.</div>';
+let q=$('search').value.toLowerCase(),f=$('filter').value;
+$('list').innerHTML=ts.filter(t=>(f==='all'||t.type===f)&&(t.name+' '+t.cat).toLowerCase().includes(q)).map(row).join('')||'<div class="empty">Sin resultados.</div>';
+$('budgetList').innerHTML=Object.entries(data.budgets).map(([c,limit])=>{let used=ts.filter(t=>t.type==='expense'&&t.cat===c).reduce((s,t)=>s+t.amount,0);return '<div class="budgetrow"><div class="goalhead"><strong>'+esc(c)+'</strong><button class="plain" onclick="openModal(\'budget\',\''+esc(c)+'\')">Editar</button></div><div class="track"><div class="fill" style="width:'+Math.min(100,used/limit*100)+'%;background:'+(used>limit?'#b85c49':'#65a575')+'"></div></div><div class="small">'+money(used)+' de '+money(limit)+(used>limit?' · Límite superado':'')+'</div></div>'}).join('')||'<div class="empty">Añade un presupuesto.</div>';
+$('foot').innerHTML=data.demo?'Incluye datos de ejemplo. <button class="plain" onclick="clearDemo()">Eliminar ejemplos</button>':'Los datos se guardan localmente en este navegador. Exporta una copia para conservar tus movimientos.';
+}
+function clearDemo(){if(confirm('¿Eliminar los datos de ejemplo? Se conservarán tus registros nuevos.')){data.transactions=data.transactions.filter(t=>!t.example); if(data.demoIds){data.transactions=data.transactions.filter(t=>!data.demoIds.includes(t.id));data.goals=data.goals.filter(g=>!data.demoIds.includes(g.id));}data.budgets={};data.demo=false;save();render()}}
+if(demo){data.demoIds=[...data.transactions,...data.goals].map(x=>x.id)}
+function field(label,name,type,value,extra=''){return '<label class="field">'+label+'<input name="'+name+'" type="'+type+'" value="'+esc(value)+'" '+extra+' required></label>'}
+function selectField(label,name,opts,val){return '<label class="field">'+label+'<select name="'+name+'">'+opts.map(([v,l])=>'<option value="'+esc(v)+'" '+(v===val?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>'}
+function openModal(m,id=''){mode=m;editId=id;let html='',title='';
+if(m==='transaction'){let t=data.transactions.find(x=>x.id===id)||{type:'expense',name:'',amount:'',cat:cats[0],date:today()};title=id?'Editar movimiento':'Nuevo movimiento';html=selectField('Tipo','type',[['expense','Gasto'],['income','Ingreso']],t.type)+field('Descripción','name','text',t.name,'maxlength="100"')+field('Importe','amount','number',t.amount,'min="0.01" step="0.01"')+selectField('Categoría','cat',cats.map(c=>[c,c]),t.cat)+field('Fecha','date','date',t.date)}
+if(m==='goal'){let g=data.goals.find(x=>x.id===id)||{name:'',target:'',saved:0};title=id?'Editar meta':'Nueva meta';html=field('Nombre','name','text',g.name,'maxlength="100"')+field('Objetivo','target','number',g.target,'min="0.01" step="0.01"')+field('Ahorrado','saved','number',g.saved,'min="0" step="0.01"')}
+if(m==='contribution'){title='Aportar al ahorro';html=field('Importe de la aportación','amount','number','','min="0.01" step="0.01"')+'<p class="small">La aportación actualiza la meta. Registra el movimiento de dinero por separado si corresponde.</p>'}
+if(m==='budget'){title=id?'Editar presupuesto':'Nuevo presupuesto';html=selectField('Categoría','cat',cats.map(c=>[c,c]),id||cats[0])+field('Límite mensual','limit','number',data.budgets[id]||'','min="0.01" step="0.01"')}
+$('modalTitle').textContent=title;$('fields').innerHTML=html+(id&&m!=='contribution'?'<button type="button" class="plain danger" id="delete">Eliminar</button>':'');$('modal').classList.remove('hidden');if($('delete'))$('delete').onclick=removeItem;$('fields').querySelector('input,select')?.focus()}
+function closeModal(){$('modal').classList.add('hidden')}
+function removeItem(){if(!confirm('¿Eliminar este registro?'))return;if(mode==='transaction')data.transactions=data.transactions.filter(x=>x.id!==editId);if(mode==='goal')data.goals=data.goals.filter(x=>x.id!==editId);if(mode==='budget')delete data.budgets[editId];save();closeModal();render()}
+$('form').onsubmit=e=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.target));if(mode==='transaction'){let t={...f,name:f.name.trim(),amount:Number(f.amount),id:editId||uid()};if(!t.name)return;if(editId)data.transactions=data.transactions.map(x=>x.id===editId?t:x);else data.transactions.push(t);$('month').value=t.date.slice(0,7)}
+if(mode==='goal'){let g={id:editId||uid(),name:f.name.trim(),target:Number(f.target),saved:Number(f.saved)};if(!g.name)return;if(editId)data.goals=data.goals.map(x=>x.id===editId?g:x);else data.goals.push(g)}
+if(mode==='contribution'){let g=data.goals.find(x=>x.id===editId);if(g)g.saved+=Number(f.amount)}
+if(mode==='budget'){if(editId&&editId!==f.cat)delete data.budgets[editId];data.budgets[f.cat]=Number(f.limit)}
+save();closeModal();render()};
+$('add').onclick=()=>openModal('transaction');$('quickGoal').onclick=$('newGoal').onclick=()=>openModal('goal');$('newBudget').onclick=()=>openModal('budget');$('all').onclick=()=>navigate('transactions');$('cancel').onclick=closeModal;$('modal').onclick=e=>{if(e.target===$('modal'))closeModal()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+$('month').onchange=render;$('search').oninput=render;$('filter').onchange=render;$('currency').onchange=()=>{data.currency=$('currency').value;save();render()};
+$('export').onclick=()=>{let csv=[['Fecha','Tipo','Descripción','Categoría','Importe','Moneda'],...monthly().map(t=>[t.date,t.type==='income'?'Ingreso':'Gasto',t.name,t.cat,t.amount,data.currency])].map(r=>r.map(v=>{let s=String(v);if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}).join(';')).join('\r\n');let url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));let a=document.createElement('a');a.href=url;a.download='clara-'+$('month').value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+Object.assign(window,{navigate,openModal,clearDemo});
+const lockButton=document.createElement('button');lockButton.className='secondary';lockButton.textContent='🔒 Bloquear';lockButton.onclick=()=>vault.lock().catch(()=>alert('No se pudieron guardar los cambios.'));$('export').after(lockButton);
+let hiddenAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hiddenAt=Date.now();else if(hiddenAt&&Date.now()-hiddenAt>60000)vault.lock().catch(()=>{});});
+save();render();
+})();
+</script><script>if("serviceWorker" in navigator && location.protocol!=="file:"){navigator.serviceWorker.register("./sw.js").catch(()=>{});}</script></body></html>
+
